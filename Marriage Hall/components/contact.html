@@ -1,0 +1,81 @@
+<!-- Contact Component -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-content">
+            <div class="contact-info" id="contactInfo">
+                <div class="contact-item" data-type="phone">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Phone</h3>
+                        <span>+91 98765 43210</span>
+                        <p>Call us for immediate assistance</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item" data-type="email">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <span>info@balasaraswathihall.com</span>
+                        <p>Send us your queries anytime</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item" data-type="location">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Address</h3>
+                        <span>Anna Nagar, Sinnamani Nagar</span>
+                        <p>Thoothukudi, Tamil Nadu 628008</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-container">
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="contactName" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="contactPhone" placeholder="Your Phone Number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="contactSubject" required>
+                                <option value="">Select Subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="services">Services Information</option>
+                                <option value="pricing">Pricing Details</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="contactMessage" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
